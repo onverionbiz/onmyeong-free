@@ -938,6 +938,11 @@
 
     var cat = $('cat');
     if (cat) cat.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('#catRev')) {
+        var rb = $('umRevBoard');
+        if (rb) rb.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
       var b = e.target.closest ? e.target.closest('button[data-k]') : null;
       if (b) toolPanel(b.dataset.k);
     });
