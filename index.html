@@ -155,27 +155,7 @@ footer button{background:none;border:1px solid #6b6268;padding:0 18px;margin-bot
 <div class="talk" id="talk"></div>
 <div id="tray"><h2 id="th"></h2><p id="tp"></p><div id="coins"></div><div id="mon" aria-live="polite"></div></div>
 <div id="pay"></div>
-<nav id="cat2" aria-label="다른 것도 보기"><p>다른 것도 까볼래?</p><button type="button" onclick="document.querySelector('#cat [data-k=총운]').click()">총운</button><button type="button" onclick="document.querySelector('#cat [data-k=풍수]').click()">풍수</button><button type="button" onclick="document.querySelector('#cat [data-k=타입]').click()">체질</button><button type="button" onclick="document.querySelector('#cat [data-k=손금]').click()">손금</button><button type="button" onclick="document.querySelector('#cat [data-k=관상]').click()">관상</button></nav><style>#cat2{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:26px 22px 6px}#cat2 p{grid-column:1/-1;color:var(--brass)}#cat2 button{min-height:46px;padding:0;background:none;border:1px solid var(--line);color:var(--ink);font:inherit;font-size:16px;cursor:pointer}</style><section id="umRevForm" aria-labelledby="umRevFT">
-<p class="urf-k">後 記</p>
-<h2 id="umRevFT">오늘 얘기, 어땠어?</h2>
-<p class="urf-sub">한 줄이면 돼. 이름은 <b>김xx</b>처럼 성만 남기고 가려서 저장해.</p>
-<div class="urf-event" role="note"><p class="urf-event-t">정성 후기 작성 시 <b>오픈 무료 패키지</b> 증정</p><p class="urf-event-s">30자 이상 쓰고 아래 연락처를 남기면 응모돼. 공개되면 <b>이벤트 후기</b>라고 작게 표시돼.</p></div>
-<div class="urf-row"><span class="urf-lab" id="ufStarLab">별점 <small id="ufStarTxt">눌러 줘</small></span>
-<div class="urf-stars" id="ufStars" role="radiogroup" aria-labelledby="ufStarLab"><button type="button" role="radio" aria-checked="false" data-v="1" aria-label="5점 중 1점">★</button><button type="button" role="radio" aria-checked="false" data-v="2" aria-label="5점 중 2점">★</button><button type="button" role="radio" aria-checked="false" data-v="3" aria-label="5점 중 3점">★</button><button type="button" role="radio" aria-checked="false" data-v="4" aria-label="5점 중 4점">★</button><button type="button" role="radio" aria-checked="false" data-v="5" aria-label="5점 중 5점">★</button></div></div>
-<div class="urf-row"><span class="urf-lab" id="ufTagLab">어떤 얘기였나</span>
-<div class="urf-tags" id="ufTags" role="radiogroup" aria-labelledby="ufTagLab"><button type="button" role="radio" aria-checked="false" data-tag="소름">소름</button><button type="button" role="radio" aria-checked="false" data-tag="눈물·위로">눈물·위로</button><button type="button" role="radio" aria-checked="false" data-tag="직업">직업</button><button type="button" role="radio" aria-checked="false" data-tag="궁합">궁합</button><button type="button" role="radio" aria-checked="false" data-tag="신년운세">신년운세</button></div></div>
-<label class="urf-field" for="ufName"><span>이름 <small>(선택 · 입력해도 자동으로 가려져)</small></span><input id="ufName" type="text" autocomplete="off" maxlength="20" placeholder="예: 김민지"></label>
-<p class="urf-mask" id="ufMask" aria-live="polite">익명으로 저장돼요</p>
-<label class="urf-field" for="ufText"><span>한 줄 후기</span><textarea id="ufText" rows="3" maxlength="120" placeholder="예: 12월 얘기 듣고 소름 돋았어"></textarea></label>
-<p class="urf-priv" id="ufTextPriv">본문에는 연락처·개인정보를 적지 마세요.</p>
-<p class="urf-count"><span id="ufCount">0</span> / 120 <span class="urf-min" id="ufMinHint">· 정성 후기 30자~</span></p>
-<label class="urf-field" for="ufContact"><span>연락처 <small>(선택 · 카톡 ID 또는 이메일 — 당첨 안내용, 공개 안 됨)</small></span><input id="ufContact" type="text" autocomplete="off" maxlength="100" placeholder="예: kakaoid 또는 name@email.com"></label>
-<p class="urf-priv">비공개 칸이에요. 게시판에는 절대 안 보여.</p>
-<label class="urf-evt" for="ufEventChk"><input type="checkbox" id="ufEventChk"><span>무료 패키지 이벤트 응모 <small>(30자 이상 + 연락처 남김 · 공개 시 '이벤트 후기'로 표시)</small></span></label>
-<button type="button" id="ufSubmit">후기 남기기</button>
-<p class="urf-msg" id="ufMsg" role="status" aria-live="polite"></p>
-<input class="urf-hp" id="ufHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-</section>
+<nav id="cat2" aria-label="다른 것도 보기"><p>다른 것도 까볼래?</p><button type="button" onclick="document.querySelector('#cat [data-k=총운]').click()">총운</button><button type="button" onclick="document.querySelector('#cat [data-k=풍수]').click()">풍수</button><button type="button" onclick="document.querySelector('#cat [data-k=타입]').click()">체질</button><button type="button" onclick="document.querySelector('#cat [data-k=손금]').click()">손금</button><button type="button" onclick="document.querySelector('#cat [data-k=관상]').click()">관상</button></nav><style>#cat2{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:26px 22px 6px}#cat2 p{grid-column:1/-1;color:var(--brass)}#cat2 button{min-height:46px;padding:0;background:none;border:1px solid var(--line);color:var(--ink);font:inherit;font-size:16px;cursor:pointer}</style>
 <section id="umShare" aria-labelledby="umShareT">
 <p class="ush-k">共 有</p>
 <h2 id="umShareT">이 얘기, 누구한테 보여 줄래?</h2>
@@ -242,17 +222,19 @@ body.um-front #umRevBoard{display:block;position:relative;width:min(100%,var(--g
 .urv-tag{border:1px solid rgba(199,154,98,.5);color:var(--brass);padding:1px 9px;font-size:12.5px;line-height:1.6;border-radius:999px;white-space:nowrap}
 .urv-prev{border:1px dashed rgba(255,255,255,.35);color:var(--soft);padding:0 7px;font-size:11.5px;border-radius:999px;white-space:nowrap}
 .urv-date{margin-left:auto;font-size:12px;opacity:.8;white-space:nowrap}
-.urv-text{margin:9px 0 0;font-size:16px;line-height:1.7;color:var(--ink);overflow-wrap:anywhere}
+.urv-text{margin:9px 0 0;font-size:16px;line-height:1.7;color:var(--ink);overflow-wrap:anywhere;white-space:pre-wrap}
 .urv-name{margin:7px 0 0;font-size:13px;color:var(--soft)}
 .urv-empty{border:1px dashed rgba(199,154,98,.38);padding:26px 16px;text-align:center;background:rgba(255,255,255,.02)}
 .urv-empty p{margin:0;font-size:16px;line-height:1.65;color:var(--ink)}
 .urv-empty small{display:block;margin-top:8px;font-size:13.5px;line-height:1.65;color:var(--soft)}
 .urv-note{margin:14px 0 0;font-size:13px;line-height:1.65;color:var(--soft)}
-#umRevForm{margin:6px 22px 0;padding:26px 0 4px;border-top:1px solid var(--line)}
+#umRevForm{margin:22px 0 0;padding:26px 0 4px;border-top:1px solid var(--line)}
 #umRevForm .urf-k{margin:0;font-size:12px;letter-spacing:.36em;color:var(--brass)}
 #umRevForm h2{margin:6px 0 0;font-size:23px;line-height:1.4;font-weight:700}
 #umRevForm .urf-sub{margin:6px 0 0;font-size:14.5px;line-height:1.65;color:var(--soft)}
 #umRevForm .urf-sub b{color:var(--brass);font-weight:400}
+#umRevForm .urf-soft{margin:8px 0 0;font-size:14.5px;line-height:1.65;color:var(--ink)}
+#umRevForm .urf-soft b{color:var(--brass);font-weight:400}
 #umRevForm .urf-row{margin-top:16px}
 #umRevForm .urf-lab{display:block;margin-bottom:4px;font-size:14px;color:var(--brass)}
 #umRevForm .urf-lab small{font-size:13px;color:var(--soft)}
@@ -266,7 +248,7 @@ body.um-front #umRevBoard{display:block;position:relative;width:min(100%,var(--g
 .urf-field>span{display:block;margin-bottom:4px;font-size:14px;color:var(--brass)}
 .urf-field small{font-size:13px;color:var(--soft)}
 .urf-field input,.urf-field textarea{display:block;width:100%;background:#26252c;border:1px solid var(--line);padding:10px 12px;font-size:16px;line-height:1.6;color:var(--ink);border-radius:0}
-.urf-field textarea{min-height:86px;resize:vertical}
+.urf-field textarea{min-height:120px;resize:vertical}
 .urf-field input::placeholder,.urf-field textarea::placeholder{color:#7c7570}
 .urf-mask{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--brass)}
 .urf-count{margin:4px 0 0;text-align:right;font-size:13px;color:var(--soft)}
@@ -288,6 +270,11 @@ body.um-front #umRevBoard{display:block;position:relative;width:min(100%,var(--g
 #umRevForm .urf-evt small{display:block;font-size:12.5px;font-weight:400;color:var(--soft)}
 .urv-evt{border:1px solid rgba(143,176,234,.55);color:#8fb0ea;padding:1px 8px;font-size:12px;line-height:1.6;border-radius:999px;white-space:nowrap}
 #res.tale #umRevForm{display:none}
+#ask #umRevForm{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);text-shadow:none}
+#ask #umRevForm h2{font-size:21px;line-height:1.4;color:var(--ink)}
+#ask #umRevForm .urf-field input,#ask #umRevForm .urf-field textarea{height:auto;min-height:44px;border:1px solid var(--line);background:#26252c!important;padding:10px 12px;font-size:16px;line-height:1.6;border-radius:0}
+#ask #umRevForm .urf-field textarea{min-height:120px;resize:vertical}
+#ask #umRevForm .urf-evt input{height:22px;min-height:0;border:0;background:none!important;padding:0}
 #umShare{margin:6px 22px 0;padding:24px 0 4px;border-top:1px solid var(--line)}
 #umShare .ush-k{margin:0;font-size:12px;letter-spacing:.36em;color:var(--brass)}
 #umShare h2{margin:6px 0 0;font-size:22px;line-height:1.4;font-weight:700}
@@ -300,6 +287,7 @@ body.um-front #umRevBoard{display:block;position:relative;width:min(100%,var(--g
 #umShare .ush-msg.err{color:#ff9d8f}
 #res.tale #umShare{display:none}
 </style>
+<div id="umRevHome" hidden></div>
 <section id="umRevBoard" data-endpoint="" data-channel="체험판V21" aria-labelledby="umRevTitle">
 <div class="urv-in">
 <header class="urv-hd">
@@ -308,8 +296,30 @@ body.um-front #umRevBoard{display:block;position:relative;width:min(100%,var(--g
 <h2 id="umRevTitle">다녀간 사람들</h2>
 <p class="urv-stat" id="umRevStat">아직 후기 0건</p>
 </header>
-<div class="urv-list" id="umRevList"><div class="urv-empty"><p>아직 등록된 후기가 없어요. 첫 번째 후기를 남겨 줘!</p><small>체험판을 끝까지 보면 맨 끝에 후기를 쓰는 칸이 있어.</small></div></div>
+<div class="urv-list" id="umRevList"><div class="urv-empty"><p>아직 등록된 후기가 없어요. 첫 번째 후기를 남겨 줘!</p><small>아래 작성란에 후기를 남기면 여기에 보여.</small></div></div>
 <p class="urv-note" id="umRevNote" hidden></p>
+<section id="umRevForm" aria-labelledby="umRevFT">
+<p class="urf-k">後 記</p>
+<h2 id="umRevFT">오늘 얘기, 어땠어?</h2>
+<p class="urf-sub">이름은 <b>김xx</b>처럼 성만 남기고 가려서 저장해.</p>
+<p class="urf-soft" id="ufSoft">오늘 풀이가 어떠셨는지, 정성스러운 후기 남겨 주시면 큰 힘이 됩니다. 안 남기셔도 풀이는 그대로 보실 수 있어요.</p>
+<div class="urf-event" role="note"><p class="urf-event-t">정성 후기 작성 시 <b>오픈 무료 패키지</b> 증정</p><p class="urf-event-s">30자 이상 쓰고 아래 연락처를 남기면 응모돼. 공개되면 <b>이벤트 후기</b>라고 작게 표시돼.</p></div>
+<div class="urf-row"><span class="urf-lab" id="ufStarLab">별점 <small id="ufStarTxt">눌러 줘</small></span>
+<div class="urf-stars" id="ufStars" role="radiogroup" aria-labelledby="ufStarLab"><button type="button" role="radio" aria-checked="false" data-v="1" aria-label="5점 중 1점">★</button><button type="button" role="radio" aria-checked="false" data-v="2" aria-label="5점 중 2점">★</button><button type="button" role="radio" aria-checked="false" data-v="3" aria-label="5점 중 3점">★</button><button type="button" role="radio" aria-checked="false" data-v="4" aria-label="5점 중 4점">★</button><button type="button" role="radio" aria-checked="false" data-v="5" aria-label="5점 중 5점">★</button></div></div>
+<div class="urf-row"><span class="urf-lab" id="ufTagLab">어떤 얘기였나</span>
+<div class="urf-tags" id="ufTags" role="radiogroup" aria-labelledby="ufTagLab"><button type="button" role="radio" aria-checked="false" data-tag="소름">소름</button><button type="button" role="radio" aria-checked="false" data-tag="눈물·위로">눈물·위로</button><button type="button" role="radio" aria-checked="false" data-tag="직업">직업</button><button type="button" role="radio" aria-checked="false" data-tag="궁합">궁합</button><button type="button" role="radio" aria-checked="false" data-tag="신년운세">신년운세</button></div></div>
+<label class="urf-field" for="ufName"><span>이름 <small>(선택 · 입력해도 자동으로 가려져)</small></span><input id="ufName" type="text" autocomplete="off" maxlength="20" placeholder="예: 김민지"></label>
+<p class="urf-mask" id="ufMask" aria-live="polite">익명으로 저장돼요</p>
+<label class="urf-field" for="ufText"><span>후기 <small>(여러 줄로 편하게 적어 주세요)</small></span><textarea id="ufText" rows="5" maxlength="600" placeholder="오늘 풀이는 어떠셨나요? 인상 깊었던 문장이나 느낀 점을 편하게 적어 주세요."></textarea></label>
+<p class="urf-priv" id="ufTextPriv">본문에는 연락처·개인정보를 적지 마세요.</p>
+<p class="urf-count"><span id="ufCount">0</span> / 600 <span class="urf-min" id="ufMinHint">· 정성 후기 30자~</span></p>
+<label class="urf-field" for="ufContact"><span>연락처 <small>(선택 · 카톡 ID 또는 이메일 — 당첨 안내용, 공개 안 됨)</small></span><input id="ufContact" type="text" autocomplete="off" maxlength="100" placeholder="예: kakaoid 또는 name@email.com"></label>
+<p class="urf-priv">비공개 칸이에요. 게시판에는 절대 안 보여.</p>
+<label class="urf-evt" for="ufEventChk"><input type="checkbox" id="ufEventChk"><span>무료 패키지 이벤트 응모 <small>(30자 이상 + 연락처 남김 · 공개 시 '이벤트 후기'로 표시)</small></span></label>
+<button type="button" id="ufSubmit">후기 남기기</button>
+<p class="urf-msg" id="ufMsg" role="status" aria-live="polite"></p>
+<input class="urf-hp" id="ufHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+</section>
 </div>
 </section>
 <script id="umRevScript">
@@ -317,7 +327,7 @@ body.um-front #umRevBoard{display:block;position:relative;width:min(100%,var(--g
 'use strict';
 var $=function(id){return document.getElementById(id)};
 var TAGS=['소름','눈물·위로','직업','궁합','신년운세'];
-var MAX=120, LS='um_rev_local_v1';
+var MAX=600, LS='um_rev_local_v1';
 
 /* 이름 → '성 + xx' (김민지→김xx, 전→전xx, 빈칸→익명). 원본은 어디에도 남기지 않는다. */
 function maskName(raw){
@@ -354,7 +364,7 @@ function validReview(r){
   if(!r||typeof r!=='object') return null;
   var n=Math.round(Number(r.rating));
   if(!(n>=1&&n<=5)) return null;
-  var t=String(r.text==null?'':r.text).replace(/\s+/g,' ').trim();
+  var t=String(r.text==null?'':r.text).replace(/\r\n?/g,'\n').replace(/[ \t]+$/gm,'').replace(/\n{3,}/g,'\n\n').trim();
   if(!t) return null;
   var tg=String(r.tag||'').trim();
   /* 공개 응답에서 읽는 칸은 이것뿐 — 연락처 같은 비공개 필드는 애초에 옮기지 않는다 */
@@ -397,7 +407,7 @@ function render(){
   for(i=0;i<pub.length;i++) html+=cardHtml(pub[i],false);
   for(i=0;i<prev.length;i++) html+=cardHtml(prev[i],true);
   if(!html){
-    html='<div class="urv-empty"><p>아직 등록된 후기가 없어요. 첫 번째 후기를 남겨 줘!</p><small>체험판을 끝까지 보면 맨 끝에 후기를 쓰는 칸이 있어.</small></div>';
+    html='<div class="urv-empty"><p>아직 등록된 후기가 없어요. 첫 번째 후기를 남겨 줘!</p><small>아래 작성란에 후기를 남기면 여기에 보여.</small></div>';
   }
   box.innerHTML=html;
   if(pub.length){
@@ -446,8 +456,33 @@ function loadPublic(){
 render();
 if(endpoint) loadPublic();
 
-/* ---- 결과 글 끝 후기 작성칸 ---- */
+/* ---- 후기 등록 카운터(숫자만 · 개인정보 0): POST /api/review-hit ---- */
+function reviewStatBase(){
+  try{ if(window.UM && typeof window.UM.apiBase==='function') return window.UM.apiBase(); }catch(e){}
+  return /(^|\.)onverion\.com$/i.test(location.hostname||'') ? '' : 'https://onverion-api-staging.onverion-biz.workers.dev';
+}
+function countReview(){
+  try{ fetch(reviewStatBase()+'/api/review-hit',{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',keepalive:true}).catch(function(){}); }catch(e){}
+}
+
+/* ---- 후기 작성칸 한 벌을 대문 게시판 ↔ 완전체 결과 맨 끝으로 옮겨 단다 ---- */
 var form=$('umRevForm');
+var revHome=$('umRevHome');
+window.umReviewMount=function(place){
+  if(!form) return;
+  if(place==='result'){
+    var slot=document.getElementById('askRevSlot');
+    if(slot && form.parentNode!==slot) slot.appendChild(form);
+    return;
+  }
+  if(place==='front'){
+    var bin=board ? board.querySelector('.urv-in') : null;
+    if(bin && form.parentNode!==bin) bin.appendChild(form);
+    return;
+  }
+  if(revHome && form.parentNode!==revHome) revHome.appendChild(form);
+};
+
 if(form){
   var st={rating:0, tag:'', busy:false};
   var starBox=$('ufStars'), tagBox=$('ufTags'), nameEl=$('ufName'), textEl=$('ufText'), msgEl=$('ufMsg'), cntEl=$('ufCount'), hpEl=$('ufHp');
@@ -482,7 +517,7 @@ if(form){
   function pad2(n){ return (n<10?'0':'')+n; }
   function submit(){
     if(st.busy) return;
-    var txt=String(textEl.value||'').replace(/\s+/g,' ').trim();
+    var txt=String(textEl.value||'').replace(/\r\n?/g,'\n').replace(/[ \t]+$/gm,'').replace(/\n{3,}/g,'\n\n').trim();
     if(!st.rating){ say('별점을 먼저 눌러 줘.',true); try{ starBox.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){} return; }
     if(!st.tag){ say('어떤 얘기였는지 하나만 골라 줘.',true); return; }
     if(!txt){ say('한 줄 후기를 적어 줘.',true); try{ textEl.focus(); }catch(e){} return; }
@@ -506,13 +541,14 @@ if(form){
       try{ localStorage.setItem(LS, JSON.stringify(local)); }catch(e){}
       render();
       say('미리보기로 저장됐어. 맨 첫 페이지(대문) 아래 후기 게시판에 보여.'+(evt?' 저장소를 연결하면 이벤트 응모까지 실제로 접수돼.':' 저장소를 연결하면 승인 후 올라가.'),false);
+      countReview();
       resetForm();
       return;
     }
     st.busy=true; $('ufSubmit').disabled=true;
     /* Apps Script 웹 앱은 CORS 헤더가 없어 no-cors text/plain POST 로 보낸다(프리플라이트 없음) */
     fetch(endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
-      .then(function(){ st.busy=false; $('ufSubmit').disabled=false; say(evt?'후기 고마워. 이벤트 응모도 함께 접수됐어. 대표가 확인하고 게시판에 올려 줄게.':'후기 고마워. 대표가 확인하고 게시판에 올려 줄게.',false); resetForm(); })
+      .then(function(){ st.busy=false; $('ufSubmit').disabled=false; say(evt?'후기 고마워. 이벤트 응모도 함께 접수됐어. 대표가 확인하고 게시판에 올려 줄게.':'후기 고마워. 대표가 확인하고 게시판에 올려 줄게.',false); countReview(); resetForm(); })
       .catch(function(){ st.busy=false; $('ufSubmit').disabled=false; say('지금은 접수가 안 됐어. 잠시 뒤에 다시 눌러 줘.',true); });
   }
   $('ufSubmit').addEventListener('click',submit);

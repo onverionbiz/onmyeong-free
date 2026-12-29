@@ -116,7 +116,7 @@
     switch (r.code) {
       case 'INVALID_INPUT': return r.message || '입력값을 확인해 주세요.';
       case 'TURNSTILE_FAILED': return '사람 확인에 실패했어요. 다시 시도해 주세요.';
-      case 'RATE_LIMITED': return '잠시 뒤에 다시 시도해 주세요.' + (r.retryAfter ? ' (' + r.retryAfter + '초 뒤)' : '');
+      case 'RATE_LIMITED': return r.message || '잠시 뒤에 다시 시도해 주세요.';
       case 'NOT_OPEN': return '아직 결과를 열지 않았어요. 곧 열려요.';
       case 'NOT_IMPLEMENTED': return '아직 결과를 만들 준비 중이에요.';
       case 'NOT_CONFIGURED': return '지금은 볼 수 없어요. 잠시 뒤에 다시 시도해 주세요.';
@@ -187,6 +187,22 @@
   /* ---------- 화면: 대문 → 첫 장면 → 입력 ---------- */
   var st = { who: 'my', topic: 'year', cal: 'solar', sex: '', love: '', job: '', timeNone: false, busy: false };
 
+  // 후기 작성칸(한 벌)을 대문 게시판 ↔ 완전체 결과 맨 끝으로 옮겨 단다 — index.html 의 umReviewMount.
+  function mountReview(place) {
+    try { if (typeof window.umReviewMount === 'function') window.umReviewMount(place); } catch (e) {}
+  }
+
+  // 방문 카운트 — 탭(세션)당 1회만 POST /api/hit (숫자만 집계 · 개인정보 0).
+  function countVisit() {
+    try {
+      if (sessionStorage.getItem('um_hit_v1')) return;
+      sessionStorage.setItem('um_hit_v1', '1');
+    } catch (e) {}
+    try {
+      fetch(apiBase() + '/api/hit', { method: 'POST', mode: 'cors', credentials: 'omit', cache: 'no-store', keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+
   function setErr(msg) { var e = $('fErr'); if (e) e.textContent = msg || ''; }
 
   function stopVideos() {
@@ -240,6 +256,7 @@
     $('say').innerHTML = '';
     stopVideos();
     syncFront();
+    mountReview('front');
     var f = $('mainGate'); if (f) f.style.display = 'block';
   }
 
@@ -249,6 +266,7 @@
     $('wrap').classList.toggle('un', st.who === 'un');
     $('gate').classList.add('go');
     syncFront();
+    mountReview('home');
     var scene = $('scene'), ask = $('ask');
     scene.hidden = false; scene.className = 'intro';
     ask.hidden = true;
@@ -294,6 +312,7 @@
   }
 
   function showForm() {
+    mountReview('home'); // #ask 를 새로 그리기 전에 후기 작성칸을 안전한 곳으로 치운다
     var scene = $('scene'), ask = $('ask');
     ask.classList.remove('pv-mode');
     scene.hidden = false; scene.className = 'asking';
@@ -849,6 +868,7 @@
   function showResult(data) {
     var ask = $('ask');
     if (!ask || !data) return;
+    mountReview('home'); // #ask 를 새로 그리기 전에 후기 작성칸을 치운다
     // 결과 화면으로 바꾸면 #ts 가 사라지므로 위젯도 정리한다 — '다시 보기'의 showForm() 이 새로 그린다.
     if (ts.widget !== null && window.turnstile && window.turnstile.remove) { try { window.turnstile.remove(ts.widget); } catch (e) {} }
     ts.widget = null; ts.token = ''; ts.err = false;
@@ -883,10 +903,12 @@
       h += '<div class="fv-quote"><p class="fv-label">한 줄로 남기면</p><p class="fv-close-p">' + esc(cards.share_one_liner.text) + '</p></div>';
     }
     h += '<button type="button" class="next pv-again fv-again" id="fAgain">다른 생일로 다시 보기</button>';
+    h += '<div id="askRevSlot"></div>'; // 완전체 결과 맨 끝 — 후기 작성칸이 여기로 옮겨 온다
     h += '</div>';
     ask.classList.add('pv-mode');
     ask.innerHTML = h;
     ask.scrollTop = 0;
+    mountReview('result');
   }
 
   /* ---------- 도구 메뉴(구세대 도구 호출 없음 · 화면만) ---------- */
@@ -938,6 +960,8 @@
       showForm: showForm,
       state: st
     };
+    mountReview(document.body.classList.contains('um-front') ? 'front' : 'home');
+    countVisit();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
