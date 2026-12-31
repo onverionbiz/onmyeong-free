@@ -1,0 +1,17 @@
+/* V21 ↔ V2 연결 — 도구 패널(총운·체질·풍수·관상)과 이야기 결과의 자잘한 보정. V21 디자인 색·서체 그대로. */
+/* 2026-12-30 복원: 도구는 원래 V21 그림·지도 iframe(toolSrc srcdoc)이 기본. #toolBody 텍스트 패널은 실패 시 fallback 만. */
+#toolBody{flex:1;width:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#121113;display:none}
+#tool.fallback #toolBody{display:block}
+#tool.fallback iframe{display:none}
+.umx{max-width:520px;margin:0 auto;padding:20px 20px 90px;color:#ebe5da;font:17px/1.9 "Gowun Batang",serif;word-break:keep-all;overflow-wrap:anywhere}
+.umx p{margin:0 0 12px}
+.umx .umx-h{font-family:"Song Myung","Gowun Batang",serif;font-weight:400;font-size:24px;line-height:1.35;margin:34px 0 12px;color:#c79a62;text-wrap:balance}
+.umx .umx-h:first-child{margin-top:0}
+.umx .umx-hook{font-weight:700;font-size:19px;line-height:1.55;margin:20px 0 8px;color:#f3eee6}
+.umx .umx-lab{margin:22px 0 5px;font-size:14px;line-height:1.5;letter-spacing:.02em;color:#c79a62}
+.umx .umx-cap{margin:8px 0 16px}
+.umx mark{background:linear-gradient(#a5141d,#a5141d) 0 0/100% 100% no-repeat;color:#fff;font-weight:700;padding:2px 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.umx .umx-note{font-size:14px;color:#b9b2aa}
+#nt p.lab{color:#c79a62;font-size:15px;margin-top:22px}
+#nt p.ck{font-weight:700}
+@media (prefers-reduced-motion:reduce){.umx *{animation:none!important;transition:none!important}}
