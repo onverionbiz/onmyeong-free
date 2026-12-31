@@ -1,7 +1,8 @@
 /* 운·명 공개 화면 — API 클라이언트 + 완전체 풀이 화면 (C안, 2026-12-29 · 지인 체험 완전체 2026-12-30)
  *
  * - 엔진·원고·말맛 DB 없음. 화면 조립과 API 호출만 한다.
- * - 공개 화면은 처음부터 v2(최신) 결과만 받는다 → 호출 대상은 POST /api/report/full (mode 'full', 완전체 리포트).
+ * - 공개 화면은 처음부터 v2(최신) 결과만 받는다 → 호출 대상은 POST /api/report/v21 (mode 'full', 완전체 리포트).
+ *   2026-12-31: /api/report/full 과 같은 정규화 데이터 + 말맛 관문(x-mattam-gate 헤더)을 타는 V21 어댑터로 바꿈(응답에 v21 블록이 더 붙지만 이 화면은 안 씀).
  *   스테이징 Worker 게이트를 지인 체험용으로 연 상태(2026-12-30 대표 지시)이며, 문장은 전부 서버에서만 만든다.
  *   구세대 무료 체험·도구 API 는 부르지 않는다(구세대는 저장만, 2026-12-29 대표 지시).
  * - 응답(opening·sections 10칸·closingDrama·newYear2027·fengshui·bodyHeadToToe·career 등)을 어둡고 금빛 테마로 그린다.
@@ -18,7 +19,7 @@
   var TS_SITEKEY = '1x00000000000000000000AA'; // 스테이징 테스트 sitekey (R3에서 prod 키로 교체)
   var TS_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
   var PREVIEW_PATH = '/api/preview'; // v2 무료 미리보기 (화면에서는 더 안 씀 · UM.preview 자리만 남김)
-  var REPORT_PATH = '/api/report/full'; // v2 완전체 리포트 (지인 체험 · 스테이징 게이트 열림)
+  var REPORT_PATH = '/api/report/v21'; // V21 어댑터 — /api/report/full 정규화 데이터 그대로 + 말맛 관문(2026-12-31)
   var REPORT_MODE = 'full';
   var PV_CSS = '' +
     '#ask.pv-mode{background:linear-gradient(180deg,#0d0c1000 0,#0d0c10d9 46px,#0d0c10f5 100%);text-shadow:none}' +
@@ -295,7 +296,7 @@
   var TOPICS = [['year', '2027 신년운세'], ['re', '재회'], ['gu', '궁합'], ['money', '돈']];
   var LOVES = [['solo', '혼자'], ['some', '마음 가는 사람'], ['pair', '만나는 사람'], ['ex', '헤어진'], ['wed', '결혼']];
   var JOBS = [['biz', '사업·장사'], ['work', '직장인'], ['free', '프리랜서'], ['invest', '투자'], ['ready', '구직 중']];
-  // 주제 → /api/report/full mode · context 매핑 (Phase 5에서 확정)
+  // 주제 → /api/report/v21 mode · context 매핑 (Phase 5에서 확정)
   var LOVE_STATUS = { solo: 'solo', some: 'some', pair: 'dating', ex: 'reunion', wed: 'married' };
   var JOB_STATUS = { biz: 'business', work: 'employed', free: 'unknown', invest: 'unknown', ready: 'seeking' };
 
